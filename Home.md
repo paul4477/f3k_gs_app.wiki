@@ -2,7 +2,6 @@
 # f3k_gs_app
 ## Web based timer and score processing for GliderScore
 
-***
 ## Introduction
 Having toyed with a web based timer for iPhone I decided it would be useful to have competition and flying slot information presented within the same set of pages. Then ideally add in time submission as well.
 
